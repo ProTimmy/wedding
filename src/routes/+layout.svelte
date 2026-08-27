@@ -194,7 +194,7 @@
 		<!-- Desktop nav spacer: reserves the space behind the fixed desktop nav -->
 		<div
 			class="hidden lg:block transition-all duration-500 ease-out"
-			style="height: {desktopNavHeight + (isNavCollapsed ? 0 : 24)}px"
+			style="height: {desktopNavHeight}px"
 		></div>
 
 		<!-- Main Content -->
